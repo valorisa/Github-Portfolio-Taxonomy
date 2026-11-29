@@ -1138,7 +1138,7 @@
     "url": "https://github.com/valorisa/FreeLLMAPI",
     "githubTopics": [],
     "language": null,
-    "stars": 5
+    "stars": 6
   },
   {
     "name": "Function-Growth-Hierarchy",
@@ -1285,7 +1285,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-27T10:29:16Z",
+    "updatedAt": "2026-11-28T09:45:12Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -3083,7 +3083,7 @@
       "tutorial"
     ],
     "language": null,
-    "stars": 49
+    "stars": 50
   },
   {
     "name": "RHEL-Ultra-Hardening-Motion",
