@@ -899,7 +899,7 @@
     ],
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-29T09:47:42Z",
+    "updatedAt": "2026-11-30T10:59:06Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy"
   },
   {
@@ -1296,7 +1296,7 @@
     ],
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-03T15:37:43Z",
+    "updatedAt": "2026-12-01T15:54:33Z",
     "url": "https://github.com/valorisa/LeCert"
   },
   {
@@ -1502,6 +1502,17 @@
     "isPrivate": false,
     "updatedAt": "2025-04-11T09:51:50Z",
     "url": "https://github.com/valorisa/mlx-dist-setup"
+  },
+  {
+    "name": "MobaRust",
+    "topics": [
+      "developer-tools",
+      "security"
+    ],
+    "isFork": true,
+    "isPrivate": false,
+    "updatedAt": "2026-11-19T20:31:33Z",
+    "url": "https://github.com/valorisa/MobaRust"
   },
   {
     "name": "MobaXterm-Keygen",

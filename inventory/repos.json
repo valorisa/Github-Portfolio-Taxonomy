@@ -683,7 +683,7 @@
       "workflow-automation"
     ],
     "language": "Python",
-    "stars": 21
+    "stars": 22
   },
   {
     "name": "Claw-Code",
@@ -1285,7 +1285,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-29T09:47:42Z",
+    "updatedAt": "2026-11-30T10:59:06Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -1890,7 +1890,7 @@
     "description": "Cross-platform CLI that simplifies Let's Encrypt certificate management. Three interaction modes (novice, standard, expert) adapt to your skill level. Obtain, renew, and revoke TLS certificates without friction. Single binary, zero dependencies.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-03T15:37:43Z",
+    "updatedAt": "2026-12-01T15:54:33Z",
     "url": "https://github.com/valorisa/LeCert",
     "githubTopics": [
       "acme",
@@ -2245,6 +2245,17 @@
     "githubTopics": [],
     "language": "Shell",
     "stars": 1
+  },
+  {
+    "name": "MobaRust",
+    "description": "Free, open-source MobaXterm alternative built with Rust: SSH, SFTP, SCP, terminals, tunnels, serial, Telnet, diagnostics, and remote administration.",
+    "isFork": true,
+    "isPrivate": false,
+    "updatedAt": "2026-11-19T20:31:33Z",
+    "url": "https://github.com/valorisa/MobaRust",
+    "githubTopics": [],
+    "language": null,
+    "stars": 0
   },
   {
     "name": "MobaXterm-Keygen",
@@ -3083,7 +3094,7 @@
       "tutorial"
     ],
     "language": null,
-    "stars": 50
+    "stars": 51
   },
   {
     "name": "RHEL-Ultra-Hardening-Motion",
