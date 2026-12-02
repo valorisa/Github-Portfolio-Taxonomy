@@ -683,7 +683,7 @@
       "workflow-automation"
     ],
     "language": "Python",
-    "stars": 22
+    "stars": 23
   },
   {
     "name": "Claw-Code",
@@ -1127,7 +1127,7 @@
       "windows"
     ],
     "language": "Dockerfile",
-    "stars": 13
+    "stars": 14
   },
   {
     "name": "FreeLLMAPI",
@@ -1285,7 +1285,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-30T10:59:06Z",
+    "updatedAt": "2026-12-01T18:33:33Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -3290,7 +3290,7 @@
     "url": "https://github.com/valorisa/socat-1.8.0.1_for_Windows",
     "githubTopics": [],
     "language": null,
-    "stars": 118
+    "stars": 119
   },
   {
     "name": "socat-cygwin-automate",
