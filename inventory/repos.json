@@ -126,7 +126,7 @@
       "uav"
     ],
     "language": "Python",
-    "stars": 1
+    "stars": 2
   },
   {
     "name": "Agent-API-Authorization-LAB",
@@ -651,7 +651,7 @@
       "workflow"
     ],
     "language": null,
-    "stars": 1
+    "stars": 2
   },
   {
     "name": "Claude-Skills",
@@ -683,7 +683,7 @@
       "workflow-automation"
     ],
     "language": "Python",
-    "stars": 24
+    "stars": 25
   },
   {
     "name": "Claw-Code",
@@ -1285,7 +1285,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-04T02:49:32Z",
+    "updatedAt": "2026-12-05T10:07:11Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -1349,7 +1349,7 @@
     "description": "CLI tool open-source automatisant intégralement la création de dépôts GitHub conformes aux Community Standards (100%) pour tout type de projet (library, webapp, cli, github-action, docs, monorepo) et stack (Python, Node, Go, Java, Rust). Élimine des heures de config manuelle.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-04T12:23:32Z",
+    "updatedAt": "2026-12-05T17:26:44Z",
     "url": "https://github.com/valorisa/Github-Universal-Scaffolding-Generator-Advanced",
     "githubTopics": [
       "automation",
