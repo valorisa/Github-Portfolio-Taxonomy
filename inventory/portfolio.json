@@ -899,7 +899,7 @@
     ],
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-09T14:11:59Z",
+    "updatedAt": "2026-12-10T16:19:09Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy"
   },
   {
@@ -1572,7 +1572,7 @@
     ],
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-10T09:23:33Z",
+    "updatedAt": "2026-12-10T17:51:39Z",
     "url": "https://github.com/valorisa/Multi-LLM-Debate-CLI"
   },
   {
@@ -1809,6 +1809,18 @@
     "isPrivate": false,
     "updatedAt": "2026-03-24T17:07:44Z",
     "url": "https://github.com/valorisa/Oracle-Linux-Ultra-Hardening-Proof-of-Concept"
+  },
+  {
+    "name": "Orjson-Remediation",
+    "topics": [
+      "data",
+      "developer-tools",
+      "windows"
+    ],
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-11T14:58:46Z",
+    "url": "https://github.com/valorisa/Orjson-Remediation"
   },
   {
     "name": "OSCAR-Prompt-Generator",
@@ -2147,7 +2159,7 @@
     ],
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-10T13:53:18Z",
+    "updatedAt": "2026-12-10T17:49:13Z",
     "url": "https://github.com/valorisa/ShellFromBrowser"
   },
   {

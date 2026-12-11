@@ -1285,7 +1285,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-09T14:11:59Z",
+    "updatedAt": "2026-12-10T16:19:09Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -2335,7 +2335,7 @@
     "description": "CLI Python qui fait débattre plusieurs LLM (GLM, DeepSeek, Qwen) via un protocole en 5 phases : cadrage silencieux, positions indépendantes, lecture croisée, révision, jugement final. Stress-teste un plan ou une architecture avant de s'engager.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-10T09:23:33Z",
+    "updatedAt": "2026-12-10T17:51:39Z",
     "url": "https://github.com/valorisa/Multi-LLM-Debate-CLI",
     "githubTopics": [
       "cli",
@@ -2635,6 +2635,17 @@
       "selinux"
     ],
     "language": "Shell",
+    "stars": 1
+  },
+  {
+    "name": "Orjson-Remediation",
+    "description": "Scripts PowerShell d'audit et de migration d'orjson vers meteorjson (Windows 11 Enterprise)",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-11T14:58:46Z",
+    "url": "https://github.com/valorisa/Orjson-Remediation",
+    "githubTopics": [],
+    "language": "PowerShell",
     "stars": 1
   },
   {
@@ -3199,7 +3210,7 @@
     "description": "Network-traversing web terminal in Go. Works anywhere a browser can reach port 443 — airports, corporate networks, anywhere. Spiritual successor to ShellInBox (port 4200). WebSocket + xterm.js, SSH client, multi-sessions, file transfer, session recording. Single binary, Docker ready.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-10T13:53:18Z",
+    "updatedAt": "2026-12-10T17:49:13Z",
     "url": "https://github.com/valorisa/ShellFromBrowser",
     "githubTopics": [
       "browser",
