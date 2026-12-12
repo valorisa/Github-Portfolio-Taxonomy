@@ -66,6 +66,7 @@ flask-gunicorn-sample-app	python,web
 Free-Claude-Code	ai,developer-tools
 Free-Claude-Code-Guide	ai,developer-tools,documentation,linux,macos,networking,windows
 FreeLLMAPI	ai,networking,research
+FRITZ-Box-4690	documentation
 Function-Growth-Hierarchy	
 Gemini-CLI-macOS	ai,automation,developer-tools,github,macos,productivity,web
 gemma-translator	
@@ -75,6 +76,7 @@ Git-vs-Github-Investigation-Guide	documentation,github
 GitHub-Actions-Audit	automation,developer-tools,devops,github,productivity,python
 GitHub-Branch-Installation-Guide	automation,devops,documentation,github,macos,productivity
 GitHub-Docker-for-Win-WSL2-Data-Extractor	ai,devops,github,linux,virtualization,windows
+GitHub-Incident-Mai-2026	ai,devops,github
 Github-Portfolio-Taxonomy	ai,cloud,data,devops,documentation,github,python
 Github-Repository-Analyzer	ai,developer-tools,github,python
 Github-Universal-Scaffolding-Generator-Advanced	automation,cryptography,developer-tools,documentation,github,python,web
