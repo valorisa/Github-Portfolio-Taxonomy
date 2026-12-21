@@ -1,40 +1,40 @@
 # Statistics
 
-- Total repositories: 253
+- Total repositories: 256
 - Forks: 83
 - Private: 0
-- Classified: 225
-- Unclassified: 28
-- Coverage: 88.93%
+- Classified: 227
+- Unclassified: 29
+- Coverage: 88.67%
 
 ## Domain Distribution
 
 | Domain | Repositories | Coverage |
 |---|---|---|
-| ai | 81 | 36.0% |
-| devops | 65 | 28.9% |
-| developer-tools | 63 | 28.0% |
-| windows | 47 | 20.9% |
-| documentation | 44 | 19.6% |
-| python | 43 | 19.1% |
-| github | 33 | 14.7% |
-| linux | 32 | 14.2% |
-| security | 29 | 12.9% |
-| macos | 25 | 11.1% |
-| automation | 24 | 10.7% |
-| networking | 23 | 10.2% |
-| virtualization | 22 | 9.8% |
-| cryptography | 18 | 8.0% |
-| web | 16 | 7.1% |
-| research | 15 | 6.7% |
+| ai | 83 | 36.6% |
+| devops | 65 | 28.6% |
+| developer-tools | 63 | 27.8% |
+| windows | 47 | 20.7% |
+| documentation | 46 | 20.3% |
+| python | 44 | 19.4% |
+| github | 33 | 14.5% |
+| linux | 32 | 14.1% |
+| security | 29 | 12.8% |
+| macos | 25 | 11.0% |
+| automation | 24 | 10.6% |
+| networking | 23 | 10.1% |
+| virtualization | 22 | 9.7% |
+| cryptography | 18 | 7.9% |
+| web | 16 | 7.0% |
+| research | 15 | 6.6% |
 | android | 14 | 6.2% |
 | productivity | 12 | 5.3% |
 | audio | 12 | 5.3% |
 | mathematics | 9 | 4.0% |
 | data | 7 | 3.1% |
-| education | 6 | 2.7% |
-| homelab | 6 | 2.7% |
+| education | 6 | 2.6% |
+| homelab | 6 | 2.6% |
 | privacy | 5 | 2.2% |
 | cloud | 4 | 1.8% |
 | monitoring | 3 | 1.3% |
-| **Total classified** | **225** | **100%** |
+| **Total classified** | **227** | **100%** |

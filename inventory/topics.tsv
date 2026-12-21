@@ -177,6 +177,8 @@ Putnam_B6_2011	ai,devops,mathematics
 pwgen_secure	ai,android,linux,macos,python
 pytubefix	audio,python
 Quickshell-Hyprland	ai,developer-tools,linux
+Radtel-RT950Pro-Ferrite	
+Rattle-Two-Languages	ai,documentation,python
 rea	
 retro-home-pbx	
 Reverse-Engineer-Anything	ai,developer-tools,devops,documentation
@@ -184,6 +186,7 @@ RHEL-Ultra-Hardening-Motion	linux,security
 RHEL-Ultra-Hardening-Proof-of-Concept	devops,linux,research,security
 Roosource	android,devops
 RSAKeyAnalyzer	cryptography
+RUTM50-Bouygues-Bbox-5G-Failover	ai,documentation
 Script_Update_VirtualBox_for_macOS	developer-tools,macos,virtualization
 serenity	
 ShellFromBrowser	ai,developer-tools,devops,networking,security,virtualization,web

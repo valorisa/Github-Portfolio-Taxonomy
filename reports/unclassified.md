@@ -9,6 +9,7 @@
 - MobaXterm-Keygen
 - MobaXterm-Keygen-Alt
 - Peter_tests_Proof_of_Concept
+- Radtel-RT950Pro-Ferrite
 - Spoon-Knife
 - Stack-Overflow-RAG-Explorer
 - Test-de-Peter-2026

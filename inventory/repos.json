@@ -187,7 +187,7 @@
     "description": "Veille documentaro-informationnelle sur les modèles d’IA de pointe : disponibilité, évolutions, accès, API, plateformes et concurrents, avec un suivi renforcé de GPT-6 Astra.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-13T23:23:28Z",
+    "updatedAt": "2026-12-20T15:22:09Z",
     "url": "https://github.com/valorisa/AI-Frontier-Watcher",
     "githubTopics": [
       "ai",
@@ -1318,7 +1318,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-19T07:24:58Z",
+    "updatedAt": "2026-12-20T07:33:28Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -3087,6 +3087,56 @@
     "stars": 1
   },
   {
+    "name": "Radtel-RT950Pro-Ferrite",
+    "description": "Synthèse FR : portatif Radtel RT-950 Pro et firmware libre Ferrite",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-20T12:46:56Z",
+    "url": "https://github.com/valorisa/Radtel-RT950Pro-Ferrite",
+    "githubTopics": [
+      "aprs",
+      "ferrite",
+      "ham-radio",
+      "radtel",
+      "rt-950-pro",
+      "sstv"
+    ],
+    "language": null,
+    "stars": 1
+  },
+  {
+    "name": "Rattle-Two-Languages",
+    "description": "Guide en français et exemples exécutables sur les deux langages nommés Rattle : le langage vérifié d'Anthropic (contrats requires/ensures, preuves AnTT) et l'esolang à commandes d'un caractère. Script Python de démonstration inclus.",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-20T10:07:00Z",
+    "url": "https://github.com/valorisa/Rattle-Two-Languages",
+    "githubTopics": [
+      "ai-generated-code",
+      "anthropic",
+      "comparison",
+      "contracts",
+      "dependent-types",
+      "documentation",
+      "esolang",
+      "esoteric-programming-language",
+      "formal-verification",
+      "french",
+      "interpreter",
+      "programming-language",
+      "proof-assistant",
+      "python",
+      "rattle",
+      "rust",
+      "termux",
+      "tutorial",
+      "verified-compilation",
+      "x86-64"
+    ],
+    "language": "Python",
+    "stars": 1
+  },
+  {
     "name": "rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "isFork": true,
@@ -3208,6 +3258,24 @@
     "githubTopics": [],
     "language": "Python",
     "stars": 2
+  },
+  {
+    "name": "RUTM50-Bouygues-Bbox-5G-Failover",
+    "description": "Guide: Teltonika RUTM50 + Bbox Ultym / B&YOU (5G failover)",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-20T21:51:55Z",
+    "url": "https://github.com/valorisa/RUTM50-Bouygues-Bbox-5G-Failover",
+    "githubTopics": [
+      "5g",
+      "bbox",
+      "failover",
+      "rutm50",
+      "rutos",
+      "teltonika"
+    ],
+    "language": null,
+    "stars": 1
   },
   {
     "name": "Script_Update_VirtualBox_for_macOS",
