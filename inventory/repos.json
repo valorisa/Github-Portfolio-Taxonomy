@@ -1318,7 +1318,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-25T08:31:35Z",
+    "updatedAt": "2026-12-26T08:06:17Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -3311,7 +3311,7 @@
     "description": "Network-traversing web terminal in Go. Works anywhere a browser can reach port 443 — airports, corporate networks, anywhere. Spiritual successor to ShellInBox (port 4200). WebSocket + xterm.js, SSH client, multi-sessions, file transfer, session recording. Single binary, Docker ready.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-24T14:30:05Z",
+    "updatedAt": "2026-12-26T22:01:42Z",
     "url": "https://github.com/valorisa/ShellFromBrowser",
     "githubTopics": [
       "browser",
@@ -3718,6 +3718,28 @@
     "stars": 1
   },
   {
+    "name": "TCA-PRC-152-Fr",
+    "description": "Analyse critique en français de la réplique radio TCA PRC-152 : puissance, cadre légal, usages",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-26T10:24:46Z",
+    "url": "https://github.com/valorisa/TCA-PRC-152-Fr",
+    "githubTopics": [
+      "airsoft",
+      "france",
+      "pmr446",
+      "prc-152",
+      "radio",
+      "radioamateur",
+      "reglementation",
+      "sdr",
+      "tca",
+      "vhf-uhf"
+    ],
+    "language": null,
+    "stars": 1
+  },
+  {
     "name": "Termux-SSH-Localhost",
     "description": "Diagnostic SSH vers localhost sous Termux : port 8022, authorized_keys, locale fr_FR",
     "isFork": false,
@@ -3873,6 +3895,28 @@
     ],
     "language": "PowerShell",
     "stars": 4
+  },
+  {
+    "name": "TS98-Tailscale-Windows-98-Fr",
+    "description": "TS98, le prototype Tailscale pour Windows 98, et comment joindre un vieux PC dès maintenant",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-26T11:15:38Z",
+    "url": "https://github.com/valorisa/TS98-Tailscale-Windows-98-Fr",
+    "githubTopics": [
+      "french",
+      "golang",
+      "networking",
+      "retrocomputing",
+      "subnet-router",
+      "tailscale",
+      "vpn",
+      "windows-2000",
+      "windows-98",
+      "wireguard"
+    ],
+    "language": null,
+    "stars": 1
   },
   {
     "name": "ttyd",

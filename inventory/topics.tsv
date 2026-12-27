@@ -211,6 +211,7 @@ sxwm
 System_Prompts_Leaks	ai
 T2-Linux-Workbench-Laboratory	ai,devops,linux,windows
 Tabular-Benchmark-MLOps	ai,devops,python,research
+TCA-PRC-152-Fr	ai
 Termux-SSH-Localhost	android,security
 Test-and-Fix-MegaLinter-Tool	automation,documentation,python
 Test-de-Peter-2026	
@@ -220,6 +221,7 @@ tmux	developer-tools
 tmux-builds	developer-tools
 transfer.sh	
 Tru64-Unix-51b-Emulation	devops,documentation,virtualization
+TS98-Tailscale-Windows-98-Fr	ai,windows
 ttyd	developer-tools,web
 Ultimate-Guide-for-Enthusiasts-of-ONKYO-TX-RZ50	devops,documentation,python,virtualization
 Ultimate-Windows-Optimization-Guide	documentation,windows
