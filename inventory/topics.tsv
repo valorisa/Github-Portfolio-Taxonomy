@@ -109,6 +109,7 @@ JSON_Web_Token_manager	cryptography,data,web
 Kindle-JIT-Threat-Model	documentation,research
 KMS_VL_ALL_AIO	ai
 KMS_VL_ALL_AIO_	ai
+knock-knock	data,monitoring
 kotaemon	
 lazyvim-japan-config	ai
 LeCert	ai,developer-tools,devops,github,security
@@ -188,6 +189,7 @@ Roosource	android,devops
 RSAKeyAnalyzer	cryptography
 RUTM50-Bouygues-Bbox-5G-Failover	ai,documentation
 Script_Update_VirtualBox_for_macOS	developer-tools,macos,virtualization
+Seguin-Maastricht-1992	ai,documentation
 serenity	
 ShellFromBrowser	ai,developer-tools,devops,networking,security,virtualization,web
 shields	devops

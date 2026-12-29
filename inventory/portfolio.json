@@ -934,7 +934,7 @@
     ],
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-27T08:08:14Z",
+    "updatedAt": "2026-12-28T09:18:37Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy"
   },
   {
@@ -1301,6 +1301,17 @@
     "isPrivate": false,
     "updatedAt": "2024-06-01T09:31:44Z",
     "url": "https://github.com/valorisa/KMS_VL_ALL_AIO_"
+  },
+  {
+    "name": "knock-knock",
+    "topics": [
+      "data",
+      "monitoring"
+    ],
+    "isFork": true,
+    "isPrivate": false,
+    "updatedAt": "2026-12-28T14:28:21Z",
+    "url": "https://github.com/valorisa/knock-knock"
   },
   {
     "name": "kotaemon",
@@ -2203,6 +2214,17 @@
     "isPrivate": false,
     "updatedAt": "2026-05-18T21:31:32Z",
     "url": "https://github.com/valorisa/Script_Update_VirtualBox_for_macOS"
+  },
+  {
+    "name": "Seguin-Maastricht-1992",
+    "topics": [
+      "ai",
+      "documentation"
+    ],
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-28T15:36:00Z",
+    "url": "https://github.com/valorisa/Seguin-Maastricht-1992"
   },
   {
     "name": "serenity",

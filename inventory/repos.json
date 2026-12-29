@@ -1318,7 +1318,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-27T08:08:14Z",
+    "updatedAt": "2026-12-28T09:18:37Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
@@ -1894,6 +1894,17 @@
     "url": "https://github.com/valorisa/KMS_VL_ALL_AIO_",
     "githubTopics": [],
     "language": null,
+    "stars": 1
+  },
+  {
+    "name": "knock-knock",
+    "description": "Knock-Knock: A Live, Multi-Protocol Honeypot Dashboard of Internet Break-in Attempts - 13 Protocols, an Extensible Framework, and a Threat-Intelligence Database Serving a Public IP Blocklist Feed",
+    "isFork": true,
+    "isPrivate": false,
+    "updatedAt": "2026-12-28T14:28:21Z",
+    "url": "https://github.com/valorisa/knock-knock",
+    "githubTopics": [],
+    "language": "Python",
     "stars": 1
   },
   {
@@ -3293,6 +3304,28 @@
       "zsh"
     ],
     "language": "Shell",
+    "stars": 1
+  },
+  {
+    "name": "Seguin-Maastricht-1992",
+    "description": "Guide de lecture du discours de Philippe Séguin contre la révision liée à Maastricht (Assemblée nationale, 5 mai 1992)",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-28T15:36:00Z",
+    "url": "https://github.com/valorisa/Seguin-Maastricht-1992",
+    "githubTopics": [
+      "1992",
+      "archives",
+      "assemblee-nationale",
+      "discours-politique",
+      "france",
+      "histoire-politique",
+      "maastricht",
+      "philippe-seguin",
+      "souverainete",
+      "union-europeenne"
+    ],
+    "language": null,
     "stars": 1
   },
   {
