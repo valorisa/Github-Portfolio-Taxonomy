@@ -366,6 +366,20 @@
     "url": "https://github.com/valorisa/brew"
   },
   {
+    "name": "CachyOS-Server-Proxmox-Fr",
+    "topics": [
+      "ai",
+      "cloud",
+      "devops",
+      "homelab",
+      "linux"
+    ],
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-29T21:57:02Z",
+    "url": "https://github.com/valorisa/CachyOS-Server-Proxmox-Fr"
+  },
+  {
     "name": "Candidature_Zen",
     "topics": [
       "ai"
@@ -934,7 +948,7 @@
     ],
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-28T09:18:37Z",
+    "updatedAt": "2026-12-29T09:02:52Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy"
   },
   {

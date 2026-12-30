@@ -567,6 +567,28 @@
     "stars": 1
   },
   {
+    "name": "CachyOS-Server-Proxmox-Fr",
+    "description": "Fiche en français sur CachyOS Server Edition (Arch Linux) : images QCOW2, RAW et rootfs, déploiement sur Proxmox VE avec cloud-init, choix de la variante CPU, vérification des images et vigilance sécurité. Projet non officiel.",
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-29T21:57:02Z",
+    "url": "https://github.com/valorisa/CachyOS-Server-Proxmox-Fr",
+    "githubTopics": [
+      "arch-linux",
+      "cachyos",
+      "cloud-init",
+      "documentation",
+      "linux-server",
+      "proxmox",
+      "proxmox-ve",
+      "qcow2",
+      "self-hosting",
+      "virtualization"
+    ],
+    "language": null,
+    "stars": 1
+  },
+  {
     "name": "Candidature_Zen",
     "description": "Automatisation de candidatures avec comportement humain simulé",
     "isFork": false,
@@ -1106,7 +1128,7 @@
     "url": "https://github.com/valorisa/Free-Claude-Code",
     "githubTopics": [],
     "language": null,
-    "stars": 2
+    "stars": 3
   },
   {
     "name": "Free-Claude-Code-Guide",
@@ -1318,7 +1340,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-28T09:18:37Z",
+    "updatedAt": "2026-12-29T09:02:52Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
