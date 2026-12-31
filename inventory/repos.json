@@ -1160,7 +1160,7 @@
       "windows"
     ],
     "language": "Dockerfile",
-    "stars": 17
+    "stars": 18
   },
   {
     "name": "FreeLLMAPI",
@@ -1340,7 +1340,7 @@
     "description": "Outil Python de classification automatique de portfolios GitHub. Taxonomie pour catégoriser repos par domaines techniques (AI/ML, Cloud, DevOps, Frontend, Backend). Analyse descriptions, détecte keywords sur 25 domaines, produit JSON, TSV et rapports Markdown. Idéal pour les ingénieurs logiciel afin d'organiser l'écosystème GitHub à leur sauce.",
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-12-29T09:02:52Z",
+    "updatedAt": "2026-12-30T08:57:34Z",
     "url": "https://github.com/valorisa/Github-Portfolio-Taxonomy",
     "githubTopics": [
       "cli-tool",
